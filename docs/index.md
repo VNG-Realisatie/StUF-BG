@@ -24,7 +24,7 @@ Verschillende ontwikkelingen maken het vernieuwen van standaarden noodzakelijk o
 
 ## Discussieplatform
 
-Hier kunt u terecht voor de [nieuwste discussies m.b.t. StUF-BG
+Hier kunt u terecht voor de [discussies m.b.t. StUF-BG
 3.10](https://github.com/VNG-Realisatie/StUF-Standaarden/labels/StUF-BG%203.10)
-en voor de [nieuwste discussies m.b.t. StUF-BG
+en voor de [discussies m.b.t. StUF-BG
 2.04](https://github.com/VNG-Realisatie/StUF-Standaarden/labels/StUF-BG%202.04).
